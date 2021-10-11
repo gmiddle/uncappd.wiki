@@ -5,8 +5,10 @@
 * Users will be directed to the feed page once logged in
 * After logging out, users are directed to the splash page
 
-## 2. Beers (CRU)
+## 2. Beers (CRUD)
 * In the 'drinks' section, users will be able to view a list of beers that have been created
+* Users will be able to select an existing beer and view it's details
+* Users will be able to create a new beer entry
 * Each beer will have a description, name, brewery, image and average rating
 * Users can click a button to add a review and rating for the beer and a different button to edit an existing review
 
