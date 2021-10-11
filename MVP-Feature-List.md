@@ -5,7 +5,7 @@
 * Users will be directed to the feed page once logged in
 * After logging out, users are directed to the splash page
 
-## 2. Beers (CRUD)
+## 2. Beers (CR)
 * In the 'Brews' section, users will be able to view a list of beers that have been created
 * Users will be able to select an existing beer and view it's details
 * Users will be able to create a new beer entry
@@ -17,7 +17,10 @@
 * Users can view their reviews in the activity section of their profile page
 * There will be a Feed section showing the most recent public reviews
 
-## 4. Profile
+## 4. Activity Feed Page
+* The activity feed page will display the most recent reviews activity globally
+
+## 5. Profile Page
 * The profile page will display the user's name, username, and a list of their most recent reviews activity
 
 ## 5. BONUS
