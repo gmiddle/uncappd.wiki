@@ -1,11 +1,11 @@
-1. Account creation, login / logout, and demo user
+# 1. Account creation, login / logout, and demo user
 * Demo user button will allow users to try the site without creating an account
 * Users can create an account and then be able to login and logout
 * Features are unavailable to users who are not logged in
 * Users will be directed to the feed page once logged in
 * After logging out, users are directed to the splash page
 
-2. Beers (CRU)
+# 2. Beers (CRU)
 * In the 'drinks' section, users will be able to view a list of beers that have been created
 * Each beer will have a description, name, brewery, image and average rating
 * Users can click a button to add a review and rating for the beer and a different button to edit an existing review
